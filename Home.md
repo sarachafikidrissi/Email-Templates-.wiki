@@ -14,7 +14,7 @@ Welcome to the Email-Templates- wiki!
 
 ![](https://github.com/sarachafikidrissi/Email-Templates-/blob/main/img/youtube.png)
 
-https://github.com/sarachafikidrissi/Email-Templates-/blob/main/img/facebook.png
+![](https://github.com/sarachafikidrissi/Email-Templates-/blob/main/img/facebook.png)
 
 ![](https://github.com/sarachafikidrissi/Email-Templates-/blob/main/img/instagram.png)
 
